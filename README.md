@@ -1,2 +1,2 @@
-# arctic_wildfires
+# alaska_wildfires
 
