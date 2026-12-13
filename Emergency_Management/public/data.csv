@@ -1,378 +1,378 @@
 Name,City or Tribe,Risk Level,Risk Score,Distance to Nearest EMS (KM),EMS Vulnerability Score,Fire Frequency Score,No. Fires Within 25KM,Nearest Historical Fire (KM),Fire Proximity Score,Evacuation Distance (KM),Isolation Score
-Chuathbaluk ,City,High Risk,1.0,16.0,0.0,1.0,4,3.0,1.0,0.0,0.0
-Village of Dot Lake,Tribe,High Risk,1.0,47.0,1.0,1.0,3,9.0,1.0,0.0,0.0
-Village of Crooked Creek,Tribe,High Risk,1.0,1.0,0.0,1.0,7,1.0,1.0,1.0,0.0
-Village of Red Devil,Tribe,High Risk,1.0,13.0,0.0,1.0,6,2.0,1.0,1.0,0.0
-Village of Lower Kalskag,Tribe,Moderate Risk,1.0,0.0,0.0,1.0,3,1.0,1.0,0.0,0.0
-Delta Junction ,City,High Risk,1.0,0.0,0.0,1.0,15,6.0,1.0,0.0,0.0
-Allakaket ,City,High Risk,1.0,64.0,1.0,1.0,4,2.0,1.0,0.0,0.0
-Village of Aniak,Tribe,High Risk,1.0,1.0,0.0,1.0,4,2.0,1.0,1.0,0.0
-Rampart Village,Tribe,High Risk,1.0,55.0,1.0,1.0,6,6.0,1.0,0.0,0.0
-Nulato Village,Tribe,High Risk,1.0,54.0,1.0,1.0,3,0.0,1.0,2.0,0.0
-Northway Village,Tribe,High Risk,1.0,0.0,0.0,1.0,6,3.0,1.0,0.0,0.0
-Nenana Native Association,Tribe,High Risk,1.0,1.0,0.0,1.0,6,2.0,1.0,0.0,0.0
-Native Village of Venetie Tribal Government (Arctic Village and Village of Venetie),Tribe,High Risk,1.0,0.0,0.0,1.0,7,2.0,1.0,3.0,0.0
-Native Village of Tetlin,Tribe,High Risk,1.0,0.0,0.0,1.0,5,1.0,1.0,1.0,0.0
-Native Village of Tanana,Tribe,High Risk,1.0,1.0,0.0,1.0,4,3.0,1.0,0.0,0.0
-Native Village of Tanacross,Tribe,High Risk,1.0,0.0,0.0,1.0,5,0.0,1.0,0.0,0.0
-Native Village of Stevens,Tribe,High Risk,1.0,0.0,0.0,1.0,6,4.0,1.0,1.0,0.0
-Native Village of Minto,Tribe,High Risk,1.0,1.0,0.0,1.0,6,2.0,1.0,0.0,0.0
-Native Village of Kobuk,Tribe,Moderate Risk,1.0,12.0,0.0,1.0,3,5.0,1.0,0.0,0.0
-Native Village of Kiana,Tribe,High Risk,1.0,31.0,1.0,1.0,3,6.0,1.0,0.0,0.0
-Galena ,City,Moderate Risk,1.0,1.0,0.0,1.0,3,2.0,1.0,0.0,0.0
-Fairbanks ,City,High Risk,1.0,0.0,0.0,1.0,6,4.0,1.0,0.0,0.0
-"Native Village of Chuathbaluk (Russian Mission, Kuskokwim)",Tribe,High Risk,1.0,17.0,0.0,1.0,4,2.0,1.0,0.0,0.0
-McGrath Native Village,Tribe,Moderate Risk,1.0,1.0,0.0,1.0,4,6.0,1.0,0.0,0.0
-Manley Hot Springs Village,Tribe,High Risk,1.0,1.0,0.0,1.0,6,4.0,1.0,0.0,0.0
-Lime Village,Tribe,High Risk,1.0,78.0,1.0,1.0,5,1.0,1.0,1.0,0.0
-Huslia Village,Tribe,High Risk,1.0,0.0,0.0,1.0,6,5.0,1.0,0.0,0.0
-Hughes Village,Tribe,High Risk,1.0,0.0,0.0,1.0,4,1.0,1.0,1.0,0.0
-Healy Lake Village,Tribe,High Risk,1.0,1.0,0.0,1.0,6,8.0,1.0,0.0,0.0
-Evansville Village (aka Bettles Field),Tribe,High Risk,1.0,0.0,0.0,1.0,7,1.0,1.0,0.0,0.0
-Circle Native Community,Tribe,High Risk,1.0,0.0,0.0,1.0,6,4.0,1.0,0.0,0.0
-Cheesh-Na Tribe,Tribe,High Risk,1.0,45.0,1.0,0.0,2,4.0,1.0,0.0,0.0
-Chalkyitsik Village,Tribe,High Risk,1.0,0.0,0.0,1.0,6,2.0,1.0,0.0,0.0
-Birch Creek Tribe,Tribe,High Risk,1.0,2.0,0.0,1.0,6,3.0,1.0,0.0,0.0
-Allakaket Village,Tribe,High Risk,1.0,64.0,1.0,1.0,4,3.0,1.0,2.0,0.0
-Alatna Village,Tribe,High Risk,1.0,67.0,1.0,1.0,4,3.0,1.0,3.0,0.0
-Kiana ,City,High Risk,1.0,31.0,1.0,1.0,3,6.0,1.0,0.0,0.0
-Huslia ,City,High Risk,1.0,0.0,0.0,1.0,5,5.0,1.0,0.0,0.0
-Hughes ,City,High Risk,1.0,2.0,0.0,1.0,4,0.0,1.0,2.0,0.0
-Tanana ,City,High Risk,1.0,0.0,0.0,1.0,4,3.0,1.0,0.0,0.0
-Nulato ,City,High Risk,1.0,53.0,1.0,1.0,3,0.0,1.0,2.0,0.0
-North Pole ,City,Moderate Risk,1.0,1.0,0.0,1.0,5,11.0,1.0,0.0,0.0
-Nenana ,City,High Risk,1.0,0.0,0.0,1.0,6,2.0,1.0,0.0,0.0
-McGrath ,City,High Risk,1.0,1.0,0.0,1.0,5,5.0,1.0,0.0,0.0
-Lower Kalskag ,City,Moderate Risk,1.0,0.0,0.0,1.0,3,1.0,1.0,0.0,0.0
-Kobuk ,City,Moderate Risk,1.0,12.0,0.0,1.0,3,5.0,1.0,0.0,0.0
-Bettles ,City,High Risk,1.0,2.0,0.0,1.0,8,1.0,1.0,1.0,0.0
-Aniak ,City,High Risk,1.0,1.0,0.0,1.0,4,2.0,1.0,0.0,0.0
-Anderson ,City,High Risk,1.0,0.0,0.0,1.0,10,6.0,1.0,0.0,0.0
-Village of Venetie (See Native Village of Venetie Tribal Government),Tribe,High Risk,1.0,0.0,0.0,1.0,7,2.0,1.0,3.0,0.0
-Telida Village,Tribe,High Risk,1.0,69.0,1.0,1.0,7,0.0,1.0,68.0,1.0
-Clark's Point ,City,Moderate Risk,0.0,1.0,0.0,0.0,1,8.0,1.0,2.0,0.0
-Yupiit of Andreafski,Tribe,Moderate Risk,0.0,1.0,0.0,0.0,1,5.0,1.0,1.0,0.0
-Adak ,City,Low Risk,0.0,0.0,0.0,0.0,0,1281.0,0.0,1.0,0.0
-Akhiok ,City,Low Risk,0.0,0.0,0.0,0.0,0,131.0,0.0,1.0,0.0
-Akiak ,City,Moderate Risk,0.0,0.0,0.0,0.0,2,9.0,1.0,1.0,0.0
-Akutan ,City,Low Risk,0.0,0.0,0.0,0.0,0,563.0,0.0,0.0,0.0
-Skagway Village,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,462.0,0.0,0.0,0.0
-Sitka Tribe of Alaska,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,636.0,0.0,0.0,0.0
-Shageluk Native Village,Tribe,Low Risk,0.0,34.0,1.0,0.0,0,25.0,0.0,0.0,0.0
-Seldovia Village Tribe,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,37.0,0.0,0.0,0.0
-Edna Bay ,City,Low Risk,0.0,1.0,0.0,0.0,0,796.0,0.0,26.0,1.0
-Eagle ,City,Moderate Risk,0.0,0.0,0.0,0.0,2,5.0,1.0,0.0,0.0
-Diomede ,City,Low Risk,0.0,0.0,0.0,0.0,0,155.0,0.0,0.0,0.0
-Dillingham ,City,Moderate Risk,0.0,0.0,0.0,0.0,2,7.0,1.0,0.0,0.0
-Deering ,City,Low Risk,0.0,0.0,0.0,0.0,0,28.0,0.0,0.0,0.0
-Craig ,City,Low Risk,0.0,0.0,0.0,0.0,0,859.0,0.0,0.0,0.0
-Cordova ,City,Low Risk,0.0,0.0,0.0,0.0,0,146.0,0.0,0.0,0.0
-Cold Bay ,City,Low Risk,0.0,1.0,0.0,0.0,0,335.0,0.0,0.0,0.0
-Coffman Cove ,City,Low Risk,0.0,0.0,0.0,0.0,0,825.0,0.0,0.0,0.0
-Village of Clarks Point,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,1,10.0,1.0,1.0,0.0
-Village of Chefornak,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,102.0,0.0,1.0,0.0
-Village of Bill Moore's Slough,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,25.0,0.0,1.0,0.0
-Manokotak ,City,Moderate Risk,0.0,0.0,0.0,0.0,2,17.0,0.0,10.0,1.0
-Larsen Bay ,City,Low Risk,0.0,0.0,0.0,0.0,0,96.0,0.0,0.0,0.0
-Kwethluk ,City,Moderate Risk,0.0,1.0,0.0,0.0,1,7.0,1.0,1.0,0.0
-Kupreanof ,City,Low Risk,0.0,2.0,0.0,0.0,0,753.0,0.0,1.0,0.0
-Koyukuk ,City,Moderate Risk,0.0,40.0,1.0,0.0,2,16.0,0.0,2.0,0.0
-Koyuk ,City,Low Risk,0.0,0.0,0.0,0.0,0,29.0,0.0,0.0,0.0
-Kotzebue ,City,Low Risk,0.0,0.0,0.0,0.0,0,65.0,0.0,1.0,0.0
-Kotlik ,City,Low Risk,0.0,0.0,0.0,0.0,0,25.0,0.0,1.0,0.0
-Kodiak ,City,Low Risk,0.0,0.0,0.0,0.0,1,19.0,0.0,0.0,0.0
-Klawock ,City,Low Risk,0.0,1.0,0.0,0.0,0,854.0,0.0,0.0,0.0
-Kivalina ,City,Low Risk,0.0,81.0,1.0,0.0,0,36.0,0.0,0.0,0.0
-Brevig Mission ,City,Low Risk,0.0,0.0,0.0,0.0,0,31.0,0.0,0.0,0.0
-Bethel ,City,Low Risk,0.0,1.0,0.0,0.0,1,24.0,0.0,0.0,0.0
-Atqasuk ,City,Low Risk,0.0,0.0,0.0,0.0,0,98.0,0.0,2.0,0.0
-Atka ,City,Low Risk,0.0,0.0,0.0,0.0,0,1146.0,0.0,3.0,0.0
-Anvik ,City,Moderate Risk,0.0,1.0,0.0,0.0,2,13.0,0.0,1.0,0.0
-Old Harbor ,City,Low Risk,0.0,2.0,0.0,0.0,0,72.0,0.0,3.0,0.0
-Nunapitchuk ,City,Low Risk,0.0,0.0,0.0,0.0,0,31.0,0.0,1.0,0.0
-Nunam Iqua ,City,Low Risk,0.0,0.0,0.0,0.0,0,34.0,0.0,1.0,0.0
-Nuiqsut ,City,Low Risk,0.0,0.0,0.0,0.0,1,15.0,0.0,1.0,0.0
-Noorvik ,City,Moderate Risk,0.0,0.0,0.0,0.0,1,12.0,1.0,2.0,0.0
-Nondalton ,City,Moderate Risk,0.0,0.0,0.0,1.0,3,18.0,0.0,1.0,0.0
-Nome ,City,Low Risk,0.0,0.0,0.0,0.0,0,74.0,0.0,0.0,0.0
-Nikolai ,City,Moderate Risk,0.0,0.0,0.0,1.0,3,13.0,0.0,0.0,0.0
-Nightmute ,City,Low Risk,0.0,0.0,0.0,0.0,0,85.0,0.0,2.0,0.0
-New Stuyahok ,City,Low Risk,0.0,0.0,0.0,0.0,1,17.0,0.0,3.0,0.0
-Newhalen ,City,Moderate Risk,0.0,0.0,0.0,0.0,2,4.0,1.0,0.0,0.0
-Napaskiak ,City,Low Risk,0.0,0.0,0.0,0.0,1,24.0,0.0,1.0,0.0
-Napakiak ,City,Low Risk,0.0,0.0,0.0,0.0,0,36.0,0.0,0.0,0.0
-Mountain Village ,City,Low Risk,0.0,1.0,0.0,0.0,0,30.0,0.0,0.0,0.0
-Mekoryuk ,City,Low Risk,0.0,4.0,0.0,0.0,0,138.0,0.0,0.0,0.0
-Marshall ,City,Low Risk,0.0,0.0,0.0,0.0,2,23.0,0.0,0.0,0.0
-St. Michael ,City,Low Risk,0.0,10.0,0.0,0.0,1,22.0,0.0,1.0,0.0
-St. Mary's ,City,Moderate Risk,0.0,1.0,0.0,0.0,1,5.0,1.0,1.0,0.0
-St. George ,City,Low Risk,0.0,74.0,1.0,0.0,0,597.0,0.0,8.0,0.0
-Russian Mission ,City,Moderate Risk,0.0,0.0,0.0,1.0,4,16.0,0.0,1.0,0.0
-Ruby ,City,Moderate Risk,0.0,0.0,0.0,1.0,3,9.0,1.0,0.0,0.0
-Quinhagak ,City,Low Risk,0.0,0.0,0.0,0.0,0,85.0,0.0,3.0,0.0
-Port Lions ,City,Low Risk,0.0,0.0,0.0,0.0,0,41.0,0.0,0.0,0.0
-Port Heiden ,City,Low Risk,0.0,2.0,0.0,0.0,1,18.0,0.0,1.0,0.0
-Port Alexander ,City,Low Risk,0.0,0.0,0.0,0.0,0,733.0,0.0,0.0,0.0
-Point Hope ,City,Low Risk,0.0,0.0,0.0,0.0,1,23.0,0.0,1.0,0.0
-Platinum ,City,Low Risk,0.0,18.0,0.0,0.0,0,90.0,0.0,1.0,0.0
-Pilot Station ,City,Moderate Risk,0.0,0.0,0.0,0.0,2,12.0,1.0,0.0,0.0
-Pilot Point ,City,Moderate Risk,0.0,0.0,0.0,0.0,2,2.0,1.0,2.0,0.0
-Pelican ,City,Low Risk,0.0,0.0,0.0,0.0,0,526.0,0.0,1.0,0.0
-Palmer ,City,Low Risk,0.0,0.0,0.0,0.0,0,29.0,0.0,0.0,0.0
-Ouzinkie ,City,Low Risk,0.0,0.0,0.0,0.0,0,35.0,0.0,0.0,0.0
-Teller ,City,Low Risk,0.0,0.0,0.0,0.0,1,23.0,0.0,0.0,0.0
-Stebbins ,City,Low Risk,0.0,1.0,0.0,0.0,0,33.0,0.0,0.0,0.0
-Soldotna ,City,Moderate Risk,0.0,0.0,0.0,0.0,2,7.0,1.0,0.0,0.0
-Sitka ,City,Moderate Risk,0.0,40.0,1.0,0.0,0,602.0,0.0,29.0,1.0
-Shungnak ,City,Moderate Risk,0.0,0.0,0.0,0.0,2,8.0,1.0,0.0,0.0
-Shishmaref ,City,Low Risk,0.0,0.0,0.0,0.0,0,81.0,0.0,1.0,0.0
-Shaktoolik ,City,Low Risk,0.0,57.0,1.0,0.0,0,43.0,0.0,0.0,0.0
-Shageluk ,City,Low Risk,0.0,33.0,1.0,0.0,0,29.0,0.0,0.0,0.0
-Seward ,City,Low Risk,0.0,0.0,0.0,0.0,0,34.0,0.0,0.0,0.0
-Seldovia ,City,Low Risk,0.0,0.0,0.0,0.0,0,37.0,0.0,0.0,0.0
-Selawik ,City,Moderate Risk,0.0,53.0,1.0,0.0,1,14.0,0.0,1.0,0.0
-Scammon Bay ,City,Moderate Risk,0.0,0.0,0.0,0.0,1,8.0,1.0,0.0,0.0
-Saxman ,City,Low Risk,0.0,0.0,0.0,0.0,0,934.0,0.0,0.0,0.0
-Savoonga ,City,Low Risk,0.0,0.0,0.0,0.0,0,273.0,0.0,0.0,0.0
-Sand Point ,City,Low Risk,0.0,1.0,0.0,0.0,0,221.0,0.0,3.0,0.0
-St. Paul ,City,Low Risk,0.0,1.0,0.0,0.0,0,568.0,0.0,6.0,0.0
-Hooper Bay ,City,Low Risk,0.0,1.0,0.0,0.0,0,31.0,0.0,0.0,0.0
-Hoonah ,City,Low Risk,0.0,0.0,0.0,0.0,0,547.0,0.0,0.0,0.0
-White Mountain ,City,Low Risk,0.0,0.0,0.0,0.0,0,30.0,0.0,0.0,0.0
-Whale Pass ,City,Low Risk,0.0,2.0,0.0,0.0,0,806.0,0.0,2.0,0.0
-Wasilla ,City,Low Risk,0.0,1.0,0.0,0.0,0,36.0,0.0,0.0,0.0
-Wales ,City,Low Risk,0.0,0.0,0.0,0.0,0,112.0,0.0,0.0,0.0
-Wainwright ,City,Low Risk,0.0,0.0,0.0,0.0,0,101.0,0.0,2.0,0.0
-Valdez ,City,Low Risk,0.0,1.0,0.0,0.0,0,77.0,0.0,0.0,0.0
-Utqiagvik ,City,Low Risk,0.0,0.0,0.0,0.0,0,185.0,0.0,0.0,0.0
-Upper Kalskag ,City,Moderate Risk,0.0,0.0,0.0,1.0,3,4.0,1.0,0.0,0.0
-Unalaska ,City,Low Risk,0.0,1.0,0.0,0.0,0,620.0,0.0,3.0,0.0
-Unalakleet ,City,Low Risk,0.0,0.0,0.0,0.0,1,17.0,0.0,1.0,0.0
-Toksook Bay ,City,Low Risk,0.0,0.0,0.0,0.0,0,91.0,0.0,1.0,0.0
-Togiak ,City,Moderate Risk,0.0,0.0,0.0,0.0,2,14.0,0.0,1.0,0.0
-Thorne Bay ,City,Low Risk,0.0,0.0,0.0,0.0,0,865.0,0.0,0.0,0.0
-Tenakee Springs ,City,Low Risk,0.0,0.0,0.0,0.0,0,582.0,0.0,0.0,0.0
-Akiak Native Community,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,2,9.0,1.0,1.0,0.0
-Akiachak Native Community,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,2,13.0,0.0,0.0,0.0
-Agdaagux Tribe of King Cove,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,328.0,0.0,7.0,0.0
-Wrangell ,City,Low Risk,0.0,0.0,0.0,0.0,0,806.0,0.0,0.0,0.0
-Whittier ,City,Low Risk,0.0,0.0,0.0,0.0,0,55.0,0.0,0.0,0.0
-King Cove ,City,Low Risk,0.0,0.0,0.0,0.0,0,328.0,0.0,7.0,0.0
-Ketchikan ,City,Low Risk,0.0,0.0,0.0,0.0,0,930.0,0.0,0.0,0.0
-Kenai ,City,Low Risk,0.0,1.0,0.0,0.0,1,20.0,0.0,0.0,0.0
-Kasaan ,City,Low Risk,0.0,0.0,0.0,0.0,0,882.0,0.0,0.0,0.0
-Kaltag ,City,Low Risk,0.0,0.0,0.0,0.0,2,23.0,0.0,0.0,0.0
-Kaktovik ,City,Low Risk,0.0,0.0,0.0,0.0,0,196.0,0.0,1.0,0.0
-Kake ,City,Low Risk,0.0,0.0,0.0,0.0,0,699.0,0.0,0.0,0.0
-Kachemak ,City,Moderate Risk,0.0,6.0,0.0,0.0,1,7.0,1.0,0.0,0.0
-Juneau ,City,Low Risk,0.0,0.0,0.0,0.0,0,579.0,0.0,0.0,0.0
-Hydaburg ,City,Low Risk,0.0,0.0,0.0,0.0,0,895.0,0.0,1.0,0.0
-Houston ,City,Low Risk,0.0,1.0,0.0,0.0,2,18.0,0.0,0.0,0.0
-Chinik Eskimo Community (Golovin),Tribe,Low Risk,0.0,0.0,0.0,0.0,0,40.0,0.0,0.0,0.0
-Chilkoot Indian Association (Haines),Tribe,Low Risk,0.0,0.0,0.0,0.0,0,470.0,0.0,0.0,0.0
-Chilkat Indian Village (Klukwan),Tribe,Low Risk,0.0,0.0,0.0,0.0,0,439.0,0.0,0.0,0.0
-Chignik Lake Village,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,72.0,0.0,1.0,0.0
-Chignik Bay Tribal Council,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,55.0,0.0,1.0,0.0
-Chickaloon Native Village,Tribe,Low Risk,0.0,6.0,0.0,0.0,0,37.0,0.0,0.0,0.0
-Chevak Native Village,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,29.0,0.0,1.0,0.0
-Central Council of the Tlingit & Haida Indian Tribes,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,567.0,0.0,0.0,0.0
-Beaver Village,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,2,12.0,1.0,0.0,0.0
-Asa'carsarmiut Tribe,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,30.0,0.0,0.0,0.0
-Arctic Village (See Native Village of Venetie Tribal Government),Tribe,Low Risk,0.0,0.0,0.0,0.0,0,48.0,0.0,2.0,0.0
-Anvik Village,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,2,13.0,0.0,0.0,0.0
-Angoon Community Association,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,630.0,0.0,0.0,0.0
-Alutiiq Tribe of Old Harbor,Tribe,Low Risk,0.0,2.0,0.0,0.0,0,71.0,0.0,3.0,0.0
-Algaaciq Native Village (St. Mary's),Tribe,Moderate Risk,0.0,1.0,0.0,0.0,1,5.0,1.0,1.0,0.0
-Aleut Community of St. Paul Island (See Pribilof Islands Aleut Communities of St. Paul & St. George Islands) (previously listed as Saint Paul Island (See Pribilof Islands Aleut Communities of St. Paul & St. George Islands)),Tribe,Low Risk,0.0,1.0,0.0,0.0,0,568.0,0.0,5.0,0.0
-Kaguyak Village,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,131.0,0.0,1.0,0.0
-Ivanof Bay Tribe,Tribe,Low Risk,0.0,2.0,0.0,0.0,0,48.0,0.0,0.0,0.0
-Iqugmiut Traditional Council,Tribe,Moderate Risk,0.0,0.0,0.0,1.0,4,16.0,0.0,1.0,0.0
-Inupiat Community of the Arctic Slope,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,187.0,0.0,2.0,0.0
-Igiugig Village,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,30.0,0.0,1.0,0.0
-Hydaburg Cooperative Association,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,894.0,0.0,1.0,0.0
-Hoonah Indian Association,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,547.0,0.0,0.0,0.0
-Holy Cross Tribe,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,2,14.0,0.0,0.0,0.0
-Gulkana Village Council,Tribe,Low Risk,0.0,4.0,0.0,0.0,0,40.0,0.0,0.0,0.0
-Emmonak Village,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,53.0,0.0,1.0,0.0
-Eklutna Native Village,Tribe,Low Risk,0.0,6.0,0.0,0.0,1,23.0,0.0,0.0,0.0
-Egegik Village,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,66.0,0.0,3.0,0.0
-Douglas Indian Association,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,578.0,0.0,0.0,0.0
-Curyung Tribal Council,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,2,8.0,1.0,0.0,0.0
-Craig Tribal Association,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,858.0,0.0,0.0,0.0
-Chuloonawick Native Village,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,53.0,0.0,1.0,0.0
-Native Village of Afognak,Tribe,Low Risk,0.0,0.0,0.0,0.0,1,19.0,0.0,0.0,0.0
-Naknek Native Village,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,29.0,0.0,0.0,0.0
-Mentasta Traditional Council,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,49.0,0.0,0.0,0.0
-Manokotak Village,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,2,17.0,0.0,10.0,1.0
-Louden Tribe (previously listed as Galena Village (aka Louden Village)),Tribe,Moderate Risk,0.0,0.0,0.0,1.0,3,5.0,1.0,0.0,0.0
-Levelock Village,Tribe,Moderate Risk,0.0,1.0,0.0,0.0,1,1.0,1.0,2.0,0.0
-Koyukuk Native Village,Tribe,Moderate Risk,0.0,40.0,1.0,0.0,2,15.0,0.0,1.0,0.0
-Kokhanok Village,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,36.0,0.0,3.0,0.0
-Knik Tribe,Tribe,Low Risk,0.0,3.0,0.0,0.0,0,31.0,0.0,0.0,0.0
-Klawock Cooperative Association,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,853.0,0.0,1.0,0.0
-King Salmon Tribe,Tribe,Low Risk,0.0,3.0,0.0,0.0,1,18.0,0.0,1.0,0.0
-King Island Native Community,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,74.0,0.0,0.0,0.0
-Ketchikan Indian Community,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,928.0,0.0,0.0,0.0
-Kenaitze Indian Tribe,Tribe,Low Risk,0.0,0.0,0.0,0.0,1,20.0,0.0,1.0,0.0
-Kasigluk Traditional Elders Council,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,33.0,0.0,0.0,0.0
-Kaktovik Village (aka Barter Island),Tribe,Low Risk,0.0,0.0,0.0,0.0,0,196.0,0.0,2.0,0.0
-Native Village of Deering,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,28.0,0.0,0.0,0.0
-Native Village of Council,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,74.0,0.0,0.0,0.0
-Native Village of Chitina,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,32.0,0.0,0.0,0.0
-Native Village of Chignik Lagoon,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,58.0,0.0,0.0,0.0
-Native Village of Chenega,Tribe,Low Risk,0.0,2.0,0.0,0.0,0,49.0,0.0,0.0,0.0
-Native Village of Cantwell,Tribe,Low Risk,0.0,3.0,0.0,0.0,0,59.0,0.0,0.0,0.0
-Native Village of Buckland,Tribe,Low Risk,0.0,0.0,0.0,0.0,2,19.0,0.0,0.0,0.0
-Native Village of Brevig Mission,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,31.0,0.0,0.0,0.0
-Native Village of Belkofski,Tribe,Low Risk,0.0,2.0,0.0,0.0,0,329.0,0.0,9.0,0.0
-Native Village of Barrow Inupiat Traditional Government,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,187.0,0.0,2.0,0.0
-Native Village of Atqasuk,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,98.0,0.0,2.0,0.0
-Native Village of Atka,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,1146.0,0.0,2.0,0.0
-Native Village of Ambler,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,27.0,0.0,0.0,0.0
-Native Village of Aleknagik,Tribe,Low Risk,0.0,0.0,0.0,0.0,1,21.0,0.0,1.0,0.0
-Native Village of Akutan,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,563.0,0.0,0.0,0.0
-Native Village of Akhiok,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,131.0,0.0,1.0,0.0
-Ekwok ,City,Low Risk,0.0,0.0,0.0,0.0,1,15.0,0.0,1.0,0.0
-Egegik ,City,Low Risk,0.0,0.0,0.0,0.0,0,66.0,0.0,3.0,0.0
-Eek ,City,Low Risk,0.0,1.0,0.0,0.0,0,56.0,0.0,0.0,0.0
-Native Village of Goodnews Bay,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,74.0,0.0,0.0,0.0
-Native Village of Georgetown,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,50.0,0.0,0.0,0.0
-Native Village of Gambell,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,73.0,0.0,0.0,0.0
-Native Village of Gakona,Tribe,Low Risk,0.0,4.0,0.0,0.0,0,32.0,0.0,0.0,0.0
-Native Village of Fort Yukon,Tribe,Moderate Risk,0.0,0.0,0.0,1.0,3,11.0,1.0,0.0,0.0
-Native Village of False Pass,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,395.0,0.0,1.0,0.0
-Native Village of Eyak (Cordova),Tribe,Low Risk,0.0,0.0,0.0,0.0,0,146.0,0.0,0.0,0.0
-Native Village of Elim,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,48.0,0.0,0.0,0.0
-Native Village of Ekwok,Tribe,Low Risk,0.0,1.0,0.0,0.0,1,16.0,0.0,0.0,0.0
-Native Village of Ekuk,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,2,7.0,1.0,0.0,0.0
-Native Village of Eek,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,55.0,0.0,1.0,0.0
-Native Village of Eagle,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,2,5.0,1.0,0.0,0.0
-Native Village of Diomede (aka Inalik),Tribe,Low Risk,0.0,0.0,0.0,0.0,0,155.0,0.0,0.0,0.0
-Native Village of Kipnuk,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,122.0,0.0,1.0,0.0
-Native Village of Karluk,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,109.0,0.0,0.0,0.0
-Native Village of Kanatak,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,36.0,0.0,0.0,0.0
-Native Village of Hooper Bay,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,31.0,0.0,0.0,0.0
-Native Village of Hamilton,Tribe,Low Risk,0.0,0.0,0.0,0.0,1,25.0,0.0,1.0,0.0
-Homer ,City,Low Risk,0.0,1.0,0.0,0.0,1,12.0,1.0,0.0,0.0
-Holy Cross ,City,Moderate Risk,0.0,0.0,0.0,0.0,2,14.0,0.0,1.0,0.0
-Gustavus ,City,Low Risk,0.0,1.0,0.0,0.0,0,512.0,0.0,0.0,0.0
-Grayling ,City,Low Risk,0.0,0.0,0.0,0.0,2,20.0,0.0,0.0,0.0
-Goodnews Bay ,City,Low Risk,0.0,0.0,0.0,0.0,0,75.0,0.0,0.0,0.0
-Golovin ,City,Low Risk,0.0,0.0,0.0,0.0,0,40.0,0.0,0.0,0.0
-Gambell ,City,Low Risk,0.0,1.0,0.0,0.0,0,319.0,0.0,1.0,0.0
-Fort Yukon ,City,Moderate Risk,0.0,1.0,0.0,0.0,2,11.0,1.0,1.0,0.0
-False Pass ,City,Low Risk,0.0,0.0,0.0,0.0,0,395.0,0.0,1.0,0.0
-Emmonak ,City,Low Risk,0.0,1.0,0.0,0.0,0,53.0,0.0,1.0,0.0
-Elim ,City,Low Risk,0.0,0.0,0.0,0.0,0,48.0,0.0,0.0,0.0
-Native Village of Nelson Lagoon,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,205.0,0.0,3.0,0.0
-Native Village of Napaskiak,Tribe,Low Risk,0.0,0.0,0.0,0.0,1,24.0,0.0,1.0,0.0
-Native Village of Napakiak,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,37.0,0.0,1.0,0.0
-Native Village of Napaimute,Tribe,Low Risk,0.0,1.0,0.0,0.0,1,24.0,0.0,0.0,0.0
-Native Village of Nanwalek (aka English Bay),Tribe,Low Risk,0.0,0.0,0.0,0.0,0,50.0,0.0,1.0,0.0
-Native Village of Mekoryuk,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,135.0,0.0,0.0,0.0
-Native Village of Mary's Igloo,Tribe,Low Risk,0.0,0.0,0.0,0.0,1,23.0,0.0,0.0,0.0
-Native Village of Marshall (aka Fortuna Ledge),Tribe,Low Risk,0.0,0.0,0.0,0.0,2,23.0,0.0,0.0,0.0
-Native Village of Larsen Bay,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,96.0,0.0,0.0,0.0
-Native Village of Kwinhagak (aka Quinhagak),Tribe,Low Risk,0.0,0.0,0.0,0.0,0,86.0,0.0,3.0,0.0
-Native Village of Kwigillingok,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,128.0,0.0,1.0,0.0
-Native Village of Koyuk,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,29.0,0.0,0.0,0.0
-Native Village of Kotzebue,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,65.0,0.0,0.0,0.0
-Native Village of Kongiganak,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,110.0,0.0,0.0,0.0
-Native Village of Kluti Kaah (aka Copper Center),Tribe,Low Risk,0.0,2.0,0.0,0.0,0,44.0,0.0,0.0,0.0
-Native Village of Kivalina,Tribe,Low Risk,0.0,81.0,1.0,0.0,0,36.0,0.0,0.0,0.0
-Native Village of Ruby,Tribe,Moderate Risk,0.0,0.0,0.0,1.0,3,9.0,1.0,0.0,0.0
-Native Village of Port Lions,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,41.0,0.0,0.0,0.0
-Native Village of Port Heiden,Tribe,Low Risk,0.0,1.0,0.0,0.0,1,20.0,0.0,3.0,0.0
-Native Village of Port Graham,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,49.0,0.0,0.0,0.0
-Native Village of Point Lay,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,94.0,0.0,1.0,0.0
-Native Village of Point Hope,Tribe,Low Risk,0.0,0.0,0.0,0.0,1,23.0,0.0,1.0,0.0
-Native Village of Pilot Point,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,2,2.0,1.0,2.0,0.0
-Native Village of Perryville,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,117.0,0.0,1.0,0.0
-Native Village of Paimiut,Tribe,Low Risk,0.0,2.0,0.0,0.0,0,49.0,0.0,0.0,0.0
-Native Village of Ouzinkie,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,35.0,0.0,0.0,0.0
-Native Village of Nunapitchuk,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,31.0,0.0,1.0,0.0
-Native Village of Nunam Iqua,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,34.0,0.0,1.0,0.0
-Native Village of Nuiqsut (aka Nooiksut),Tribe,Low Risk,0.0,0.0,0.0,0.0,1,15.0,0.0,1.0,0.0
-Native Village of Noatak,Tribe,Moderate Risk,0.0,56.0,1.0,0.0,1,18.0,0.0,1.0,0.0
-Native Village of Nikolski,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,806.0,0.0,187.0,1.0
-Native Village of Nightmute,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,86.0,0.0,2.0,0.0
-Native Village of Unga,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,220.0,0.0,4.0,0.0
-Native Village of Unalakleet,Tribe,Low Risk,0.0,0.0,0.0,0.0,1,16.0,0.0,0.0,0.0
-Native Village of Tyonek,Tribe,Moderate Risk,0.0,1.0,0.0,0.0,1,1.0,1.0,1.0,0.0
-Native Village of Tununak,Tribe,Low Risk,0.0,10.0,0.0,0.0,0,89.0,0.0,1.0,0.0
-Native Village of Tuntutuliak,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,86.0,0.0,1.0,0.0
-Native Village of Teller,Tribe,Low Risk,0.0,0.0,0.0,0.0,1,23.0,0.0,0.0,0.0
-Native Village of Tazlina,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,47.0,0.0,0.0,0.0
-Native Village of Tatitlek,Tribe,Low Risk,0.0,30.0,1.0,0.0,0,108.0,0.0,1.0,0.0
-Native Village of South Naknek (previously listed as South Naknek Village),Tribe,Low Risk,0.0,2.0,0.0,0.0,0,31.0,0.0,1.0,0.0
-Native Village of Shungnak,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,2,9.0,1.0,0.0,0.0
-Native Village of Shishmaref,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,81.0,0.0,1.0,0.0
-Native Village of Shaktoolik,Tribe,Low Risk,0.0,56.0,1.0,0.0,0,42.0,0.0,0.0,0.0
-Native Village of Selawik,Tribe,Moderate Risk,0.0,53.0,1.0,0.0,1,15.0,0.0,1.0,0.0
-Native Village of Scammon Bay,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,1,8.0,1.0,1.0,0.0
-Native Village of Savoonga,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,273.0,0.0,0.0,0.0
-Native Village of Saint Michael,Tribe,Moderate Risk,0.0,13.0,0.0,0.0,2,19.0,0.0,4.0,0.0
-Organized Village of Kwethluk,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,1,6.0,1.0,0.0,0.0
-Organized Village of Kasaan,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,882.0,0.0,1.0,0.0
-Organized Village of Kake,Tribe,Low Risk,0.0,2.0,0.0,0.0,0,701.0,0.0,0.0,0.0
-Organized Village of Grayling (aka Holikachuk),Tribe,Low Risk,0.0,0.0,0.0,0.0,2,20.0,0.0,0.0,0.0
-Nunakauyarmiut Tribe,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,91.0,0.0,1.0,0.0
-Noorvik Native Community,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,1,12.0,1.0,2.0,0.0
-Nondalton Tribe (previously listed as Nondalton Village),Tribe,Moderate Risk,0.0,0.0,0.0,1.0,3,18.0,0.0,1.0,0.0
-Nome Eskimo Community,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,73.0,0.0,0.0,0.0
-Ninilchik Village,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,32.0,0.0,0.0,0.0
-Nikolai Village,Tribe,Moderate Risk,0.0,0.0,0.0,1.0,3,13.0,0.0,0.0,0.0
-Newtok Village,Tribe,Moderate Risk,0.0,52.0,1.0,0.0,0,40.0,0.0,16.0,1.0
-Newhalen Village,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,2,4.0,1.0,0.0,0.0
-New Stuyahok Village,Tribe,Low Risk,0.0,0.0,0.0,0.0,1,17.0,0.0,3.0,0.0
-New Koliganek Village Council,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,33.0,0.0,1.0,0.0
-Native Village of White Mountain,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,30.0,0.0,0.0,0.0
-Native Village of Wales,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,112.0,0.0,0.0,0.0
-Village of Atmautluak,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,40.0,0.0,1.0,0.0
-Salamatof Tribe,Tribe,Moderate Risk,0.0,5.0,0.0,0.0,1,12.0,1.0,0.0,0.0
-St. George Island (See Pribilof Islands Aleut Communities of St. Paul & St. George Islands),Tribe,Low Risk,0.0,74.0,1.0,0.0,0,597.0,0.0,8.0,0.0
-Qawalangin Tribe of Unalaska,Tribe,Low Risk,0.0,2.0,0.0,0.0,0,620.0,0.0,5.0,0.0
-Qagan Tayagungin Tribe of Sand Point,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,221.0,0.0,3.0,0.0
-Pribilof Islands Aleut Communities of St. Paul & St. George Islands (St. George Island and Saint Paul Island),Tribe,Low Risk,0.0,2.0,0.0,0.0,0,569.0,0.0,6.0,0.0
-Portage Creek Village (aka Ohgsenakale),Tribe,Low Risk,0.0,1.0,0.0,0.0,0,50.0,0.0,0.0,0.0
-Platinum Traditional Village,Tribe,Low Risk,0.0,18.0,0.0,0.0,0,90.0,0.0,1.0,0.0
-Pitka's Point Traditional Council,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,1,11.0,1.0,0.0,0.0
-Pilot Station Traditional Village,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,2,12.0,1.0,0.0,0.0
-Petersburg Indian Association,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,755.0,0.0,0.0,0.0
-Pedro Bay Village,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,42.0,0.0,2.0,0.0
-Pauloff Harbor Village,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,221.0,0.0,3.0,0.0
-Oscarville Traditional Village,Tribe,Low Risk,0.0,0.0,0.0,0.0,1,25.0,0.0,1.0,0.0
-Orutsararmiut Traditional Native Council,Tribe,Low Risk,0.0,2.0,0.0,0.0,0,26.0,0.0,0.0,0.0
-Organized Village of Saxman,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,934.0,0.0,0.0,0.0
-Alakanuk ,City,Low Risk,0.0,0.0,0.0,0.0,0,45.0,0.0,1.0,0.0
-Anchorage ,City,Low Risk,0.0,1.0,0.0,0.0,0,49.0,0.0,0.0,0.0
-Chignik ,City,Low Risk,0.0,0.0,0.0,0.0,0,56.0,0.0,0.0,0.0
-Chevak ,City,Low Risk,0.0,0.0,0.0,0.0,0,29.0,0.0,2.0,0.0
-Chefornak ,City,Low Risk,0.0,0.0,0.0,0.0,0,102.0,0.0,1.0,0.0
-Buckland ,City,Low Risk,0.0,0.0,0.0,0.0,2,19.0,0.0,0.0,0.0
-Village of Solomon,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,73.0,0.0,0.0,0.0
-Village of Sleetmute,Tribe,Moderate Risk,0.0,0.0,0.0,1.0,4,10.0,1.0,0.0,0.0
-Village of Ohogamiut,Tribe,Low Risk,0.0,0.0,0.0,0.0,2,23.0,0.0,0.0,0.0
-Village of Kotlik,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,25.0,0.0,1.0,0.0
-Village of Kaltag,Tribe,Low Risk,0.0,0.0,0.0,0.0,2,23.0,0.0,0.0,0.0
-Village of Kalskag,Tribe,Moderate Risk,0.0,0.0,0.0,1.0,3,4.0,1.0,0.0,0.0
-Village of Iliamna,Tribe,Moderate Risk,0.0,1.0,0.0,0.0,2,2.0,1.0,0.0,0.0
-Aleknagik ,City,Low Risk,0.0,0.0,0.0,0.0,1,21.0,0.0,0.0,0.0
-Sun'aq Tribe of Kodiak,Tribe,Low Risk,0.0,0.0,0.0,0.0,1,19.0,0.0,0.0,0.0
-Stebbins Community Association,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,32.0,0.0,0.0,0.0
-Angoon ,City,Low Risk,0.0,0.0,0.0,0.0,0,630.0,0.0,0.0,0.0
-Ambler ,City,Low Risk,0.0,0.0,0.0,0.0,0,27.0,0.0,0.0,0.0
-Anaktuvuk Pass ,City,Low Risk,0.0,0.0,0.0,0.0,0,60.0,0.0,1.0,0.0
-Yakutat Tlingit Tribe,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,258.0,0.0,0.0,0.0
-Wrangell Cooperative Association,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,807.0,0.0,0.0,0.0
-Village of Wainwright,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,101.0,0.0,1.0,0.0
-Village of Stony River,Tribe,Moderate Risk,0.0,0.0,0.0,1.0,3,5.0,1.0,0.0,0.0
-Village of Anaktuvuk Pass,Tribe,Low Risk,0.0,1.0,0.0,0.0,0,60.0,0.0,1.0,0.0
-Village of Alakanuk,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,45.0,0.0,1.0,0.0
-Umkumiut Native Village,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,86.0,0.0,2.0,0.0
-Ugashik Village,Tribe,Low Risk,0.0,2.0,0.0,0.0,0,49.0,0.0,0.0,0.0
-Twin Hills Village,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,2,9.0,1.0,0.0,0.0
-Tuluksak Native Community,Tribe,Moderate Risk,0.0,26.0,1.0,0.0,2,14.0,0.0,1.0,0.0
-Traditional Village of Togiak,Tribe,Moderate Risk,0.0,0.0,0.0,0.0,2,14.0,0.0,1.0,0.0
-Tangirnaq Native Village,Tribe,Low Risk,0.0,0.0,0.0,0.0,1,19.0,0.0,0.0,0.0
-Takotna Village,Tribe,Moderate Risk,0.0,0.0,0.0,1.0,3,15.0,0.0,0.0,0.0
+Telida Village,Tribe,High Risk,1.0,68.72,1.0,1.0,7,0.19,0.99,67.71,1.0
+Lime Village,Tribe,High Risk,0.82,77.71,1.0,1.0,5,1.38,0.94,0.57,0.03
+Rampart Village,Tribe,High Risk,0.76,54.99,1.0,1.0,6,5.66,0.77,0.19,0.01
+Alatna Village,Tribe,High Risk,0.74,66.87,1.0,0.8,4,3.2,0.87,2.66,0.13
+Allakaket ,City,High Risk,0.74,64.08,1.0,0.8,4,1.81,0.93,0.11,0.01
+Allakaket Village,Tribe,High Risk,0.73,64.15,1.0,0.8,4,3.24,0.87,1.62,0.08
+Nulato Village,Tribe,High Risk,0.72,54.03,1.0,0.6,3,0.0,1.0,2.04,0.1
+Nulato ,City,High Risk,0.71,53.05,1.0,0.6,3,0.18,0.99,1.76,0.09
+Village of Red Devil,Tribe,High Risk,0.68,12.92,0.26,1.0,6,2.01,0.92,0.54,0.03
+Native Village of Venetie Tribal Government (Arctic Village and Village of Venetie),Tribe,High Risk,0.66,0.27,0.01,1.0,7,1.76,0.93,2.53,0.13
+Native Village of Tetlin,Tribe,High Risk,0.66,0.32,0.01,1.0,5,1.23,0.95,1.37,0.07
+Native Village of Tanacross,Tribe,High Risk,0.66,0.0,0.0,1.0,5,0.5,0.98,0.2,0.01
+Village of Venetie (See Native Village of Venetie Tribal Government),Tribe,High Risk,0.66,0.42,0.01,1.0,7,1.77,0.93,2.68,0.13
+Evansville Village (aka Bettles Field),Tribe,High Risk,0.65,0.17,0.0,1.0,7,1.03,0.96,0.07,0.0
+Village of Crooked Creek,Tribe,High Risk,0.65,1.05,0.02,1.0,7,1.35,0.95,0.54,0.03
+Bettles ,City,High Risk,0.65,1.94,0.04,1.0,8,1.39,0.94,0.55,0.03
+Chalkyitsik Village,Tribe,High Risk,0.64,0.05,0.0,1.0,6,1.82,0.93,0.22,0.01
+Native Village of Minto,Tribe,High Risk,0.64,0.56,0.01,1.0,6,1.74,0.93,0.1,0.0
+Nenana Native Association,Tribe,High Risk,0.64,0.79,0.02,1.0,6,1.52,0.94,0.1,0.01
+Nenana ,City,High Risk,0.64,0.23,0.0,1.0,6,1.83,0.93,0.11,0.01
+Birch Creek Tribe,Tribe,High Risk,0.63,2.38,0.05,1.0,6,2.58,0.9,0.05,0.0
+Hughes ,City,High Risk,0.62,1.59,0.03,0.8,4,0.05,1.0,2.15,0.11
+"Native Village of Chuathbaluk (Russian Mission, Kuskokwim)",Tribe,High Risk,0.62,16.51,0.33,0.8,4,2.48,0.9,0.05,0.0
+Northway Village,Tribe,High Risk,0.62,0.06,0.0,1.0,6,3.41,0.86,0.11,0.01
+Manley Hot Springs Village,Tribe,High Risk,0.62,0.88,0.02,1.0,6,3.62,0.86,0.04,0.0
+Chuathbaluk ,City,High Risk,0.62,16.44,0.33,0.8,4,2.81,0.89,0.37,0.02
+Fairbanks ,City,High Risk,0.61,0.08,0.0,1.0,6,4.0,0.84,0.17,0.01
+Native Village of Stevens,Tribe,High Risk,0.61,0.03,0.0,1.0,6,4.41,0.82,1.05,0.05
+Circle Native Community,Tribe,High Risk,0.61,0.07,0.0,1.0,6,3.86,0.85,0.03,0.0
+Huslia ,City,High Risk,0.6,0.36,0.01,1.0,5,5.24,0.79,0.41,0.02
+Huslia Village,Tribe,High Risk,0.59,0.3,0.01,1.0,6,5.43,0.78,0.49,0.02
+Delta Junction ,City,High Risk,0.59,0.45,0.01,1.0,15,5.52,0.78,0.01,0.0
+Hughes Village,Tribe,High Risk,0.59,0.29,0.01,0.8,4,0.87,0.97,0.82,0.04
+Anderson ,City,High Risk,0.59,0.44,0.01,1.0,10,5.54,0.78,0.14,0.01
+McGrath ,City,High Risk,0.59,0.73,0.01,1.0,5,5.46,0.78,0.15,0.01
+Village of Aniak,Tribe,High Risk,0.58,0.96,0.02,0.8,4,2.16,0.91,1.01,0.05
+Aniak ,City,High Risk,0.57,0.98,0.02,0.8,4,2.35,0.91,0.36,0.02
+Village of Dot Lake,Tribe,High Risk,0.56,46.81,0.94,0.6,3,9.3,0.63,0.04,0.0
+Cheesh-Na Tribe,Tribe,High Risk,0.56,44.55,0.89,0.4,2,4.2,0.83,0.09,0.0
+Kiana ,City,High Risk,0.56,30.92,0.62,0.6,3,5.8,0.77,0.28,0.01
+Tanana ,City,High Risk,0.56,0.08,0.0,0.8,4,2.76,0.89,0.44,0.02
+Native Village of Tanana,Tribe,High Risk,0.56,0.58,0.01,0.8,4,2.88,0.88,0.26,0.01
+Healy Lake Village,Tribe,High Risk,0.56,1.32,0.03,1.0,6,8.28,0.67,0.04,0.0
+Native Village of Kiana,Tribe,High Risk,0.56,31.09,0.62,0.6,3,5.68,0.77,0.32,0.02
+McGrath Native Village,Tribe,Moderate Risk,0.52,0.7,0.01,0.8,4,5.54,0.78,0.1,0.0
+North Pole ,City,Moderate Risk,0.52,0.58,0.01,1.0,5,11.12,0.56,0.17,0.01
+Lower Kalskag ,City,Moderate Risk,0.52,0.24,0.0,0.6,3,1.03,0.96,0.09,0.0
+Village of Lower Kalskag,Tribe,Moderate Risk,0.52,0.12,0.0,0.6,3,0.78,0.97,0.07,0.0
+Kobuk ,City,Moderate Risk,0.51,11.57,0.23,0.6,3,4.75,0.81,0.13,0.01
+Native Village of Kobuk,Tribe,Moderate Risk,0.51,11.59,0.23,0.6,3,4.71,0.81,0.11,0.01
+Galena ,City,Moderate Risk,0.5,0.71,0.01,0.6,3,2.11,0.92,0.08,0.0
+Upper Kalskag ,City,Moderate Risk,0.48,0.14,0.0,0.6,3,4.0,0.84,0.09,0.0
+Village of Kalskag,Tribe,Moderate Risk,0.47,0.0,0.0,0.6,3,4.09,0.84,0.09,0.0
+Village of Stony River,Tribe,Moderate Risk,0.46,0.35,0.01,0.6,3,5.23,0.79,0.21,0.01
+Native Village of Pilot Point,Tribe,Moderate Risk,0.46,0.16,0.0,0.4,2,1.68,0.93,1.83,0.09
+Louden Tribe (previously listed as Galena Village (aka Louden Village)),Tribe,Moderate Risk,0.46,0.4,0.01,0.6,3,4.93,0.8,0.02,0.0
+Village of Sleetmute,Tribe,Moderate Risk,0.46,0.07,0.0,0.8,4,10.14,0.59,0.38,0.02
+Pilot Point ,City,Moderate Risk,0.46,0.24,0.0,0.4,2,1.72,0.93,1.86,0.09
+Village of Iliamna,Tribe,Moderate Risk,0.44,0.92,0.02,0.4,2,2.1,0.92,0.05,0.0
+Newhalen Village,Tribe,Moderate Risk,0.42,0.01,0.0,0.4,2,3.52,0.86,0.07,0.0
+Levelock Village,Tribe,Moderate Risk,0.41,0.61,0.01,0.2,1,0.57,0.98,1.93,0.1
+Native Village of Ruby,Tribe,Moderate Risk,0.41,0.12,0.0,0.6,3,8.94,0.64,0.25,0.01
+Newhalen ,City,Moderate Risk,0.41,0.14,0.0,0.4,2,3.61,0.86,0.01,0.0
+Ruby ,City,Moderate Risk,0.41,0.21,0.0,0.6,3,9.04,0.64,0.27,0.01
+Koyukuk ,City,Moderate Risk,0.4,39.9,0.8,0.4,2,16.28,0.35,1.61,0.08
+Native Village of Eagle,Tribe,Moderate Risk,0.4,0.34,0.01,0.4,2,4.8,0.81,0.1,0.0
+Koyukuk Native Village,Tribe,Moderate Risk,0.4,39.5,0.79,0.4,2,15.39,0.38,0.57,0.03
+Eagle ,City,Moderate Risk,0.4,0.32,0.01,0.4,2,4.82,0.81,0.13,0.01
+Native Village of Fort Yukon,Tribe,Moderate Risk,0.39,0.33,0.01,0.6,3,10.87,0.57,0.18,0.01
+Russian Mission ,City,Moderate Risk,0.39,0.23,0.0,0.8,4,15.93,0.36,1.13,0.06
+Iqugmiut Traditional Council,Tribe,Moderate Risk,0.39,0.22,0.0,0.8,4,16.16,0.35,1.23,0.06
+Native Village of Tyonek,Tribe,Moderate Risk,0.39,0.53,0.01,0.2,1,0.96,0.96,0.9,0.05
+Selawik ,City,Moderate Risk,0.39,52.61,1.0,0.2,1,14.27,0.43,1.16,0.06
+Native Village of Selawik,Tribe,Moderate Risk,0.38,52.8,1.0,0.2,1,14.85,0.41,1.3,0.06
+Dillingham ,City,Moderate Risk,0.37,0.48,0.01,0.4,2,7.48,0.7,0.17,0.01
+Curyung Tribal Council,Tribe,Moderate Risk,0.37,0.4,0.01,0.4,2,7.59,0.7,0.42,0.02
+Soldotna ,City,Moderate Risk,0.37,0.43,0.01,0.4,2,6.77,0.73,0.08,0.0
+Native Village of Ekuk,Tribe,Moderate Risk,0.37,0.24,0.0,0.4,2,7.23,0.71,0.02,0.0
+Tuluksak Native Community,Tribe,Moderate Risk,0.37,25.84,0.52,0.4,2,14.11,0.44,0.65,0.03
+Shungnak ,City,Moderate Risk,0.36,0.23,0.0,0.4,2,8.36,0.67,0.47,0.02
+Twin Hills Village,Tribe,Moderate Risk,0.35,0.09,0.0,0.4,2,9.1,0.64,0.36,0.02
+Native Village of Shungnak,Tribe,Moderate Risk,0.35,0.16,0.0,0.4,2,8.52,0.66,0.31,0.02
+Nikolai Village,Tribe,Moderate Risk,0.35,0.18,0.0,0.6,3,13.44,0.46,0.34,0.02
+Akiak ,City,Moderate Risk,0.35,0.46,0.01,0.4,2,9.23,0.63,1.02,0.05
+Akiak Native Community,Tribe,Moderate Risk,0.35,0.01,0.0,0.4,2,8.78,0.65,0.61,0.03
+Nikolai ,City,Moderate Risk,0.35,0.06,0.0,0.6,3,13.33,0.47,0.22,0.01
+St. Mary's ,City,Moderate Risk,0.34,0.62,0.01,0.2,1,4.8,0.81,1.14,0.06
+Yupiit of Andreafski,Tribe,Moderate Risk,0.34,0.55,0.01,0.2,1,4.82,0.81,1.08,0.05
+Algaaciq Native Village (St. Mary's),Tribe,Moderate Risk,0.34,0.54,0.01,0.2,1,4.83,0.81,1.07,0.05
+Kachemak ,City,Moderate Risk,0.33,6.19,0.12,0.2,1,6.92,0.72,0.11,0.01
+Native Village of Noatak,Tribe,Moderate Risk,0.33,55.6,1.0,0.2,1,18.35,0.27,0.83,0.04
+Takotna Village,Tribe,Moderate Risk,0.33,0.35,0.01,0.6,3,15.45,0.38,0.05,0.0
+Organized Village of Kwethluk,Tribe,Moderate Risk,0.32,0.01,0.0,0.2,1,6.11,0.76,0.04,0.0
+Manokotak Village,Tribe,Moderate Risk,0.32,0.29,0.01,0.4,2,17.41,0.3,10.26,0.51
+Fort Yukon ,City,Moderate Risk,0.32,1.45,0.03,0.4,2,11.45,0.54,0.69,0.03
+Manokotak ,City,Moderate Risk,0.32,0.11,0.0,0.4,2,17.33,0.31,10.46,0.52
+Sitka ,City,Moderate Risk,0.31,40.49,0.81,0.0,0,601.82,0.0,28.57,1.0
+Kwethluk ,City,Moderate Risk,0.31,0.65,0.01,0.2,1,6.76,0.73,0.61,0.03
+Pilot Station Traditional Village,Tribe,Moderate Risk,0.31,0.49,0.01,0.4,2,11.85,0.53,0.1,0.01
+Pilot Station ,City,Moderate Risk,0.31,0.14,0.0,0.4,2,11.97,0.52,0.1,0.0
+Beaver Village,Tribe,Moderate Risk,0.31,0.36,0.01,0.4,2,11.81,0.53,0.05,0.0
+Newtok Village,Tribe,Moderate Risk,0.31,51.77,1.0,0.0,0,40.2,0.0,16.11,0.81
+Clark's Point ,City,Moderate Risk,0.3,1.2,0.02,0.2,1,8.36,0.67,1.75,0.09
+Nondalton Tribe (previously listed as Nondalton Village),Tribe,Moderate Risk,0.3,0.09,0.0,0.6,3,17.91,0.28,0.94,0.05
+Native Village of Scammon Bay,Tribe,Moderate Risk,0.3,0.19,0.0,0.2,1,7.95,0.68,0.57,0.03
+Nondalton ,City,Moderate Risk,0.3,0.05,0.0,0.6,3,17.92,0.28,0.98,0.05
+Anvik ,City,Moderate Risk,0.3,0.73,0.01,0.4,2,12.9,0.48,0.79,0.04
+Scammon Bay ,City,Moderate Risk,0.29,0.06,0.0,0.2,1,8.03,0.68,0.48,0.02
+Akiachak Native Community,Tribe,Moderate Risk,0.29,0.38,0.01,0.4,2,13.23,0.47,0.07,0.0
+Togiak ,City,Moderate Risk,0.29,0.36,0.01,0.4,2,13.85,0.45,1.5,0.07
+Anvik Village,Tribe,Moderate Risk,0.29,0.07,0.0,0.4,2,13.26,0.47,0.03,0.0
+Holy Cross ,City,Moderate Risk,0.29,0.26,0.01,0.4,2,13.56,0.46,0.63,0.03
+Native Village of Saint Michael,Tribe,Moderate Risk,0.29,13.19,0.26,0.4,2,19.22,0.23,3.97,0.2
+Traditional Village of Togiak,Tribe,Moderate Risk,0.28,0.05,0.0,0.4,2,14.23,0.43,1.14,0.06
+Village of Clarks Point,Tribe,Moderate Risk,0.28,0.15,0.0,0.2,1,9.5,0.62,0.96,0.05
+Holy Cross Tribe,Tribe,Moderate Risk,0.28,0.33,0.01,0.4,2,13.84,0.45,0.07,0.0
+Noorvik Native Community,Tribe,Moderate Risk,0.26,0.49,0.01,0.2,1,11.72,0.53,1.82,0.09
+Noorvik ,City,Moderate Risk,0.26,0.33,0.01,0.2,1,11.75,0.53,1.59,0.08
+Pitka's Point Traditional Council,Tribe,Moderate Risk,0.26,0.01,0.0,0.2,1,10.64,0.57,0.2,0.01
+Salamatof Tribe,Tribe,Moderate Risk,0.25,5.04,0.1,0.2,1,12.27,0.51,0.07,0.0
+St. George Island (See Pribilof Islands Aleut Communities of St. Paul & St. George Islands),Tribe,Low Risk,0.24,73.87,1.0,0.0,0,597.28,0.0,7.73,0.39
+Homer ,City,Low Risk,0.24,0.93,0.02,0.2,1,11.86,0.53,0.01,0.0
+St. George ,City,Low Risk,0.24,73.93,1.0,0.0,0,597.23,0.0,7.82,0.39
+Houston ,City,Low Risk,0.23,0.71,0.01,0.4,2,17.74,0.29,0.03,0.0
+Native Village of Buckland,Tribe,Low Risk,0.21,0.19,0.0,0.4,2,18.98,0.24,0.12,0.01
+Native Village of Nuiqsut (aka Nooiksut),Tribe,Low Risk,0.21,0.33,0.01,0.2,1,15.03,0.4,0.96,0.05
+Buckland ,City,Low Risk,0.21,0.19,0.0,0.4,2,18.97,0.24,0.05,0.0
+Grayling ,City,Low Risk,0.21,0.32,0.01,0.4,2,19.53,0.22,0.14,0.01
+Organized Village of Grayling (aka Holikachuk),Tribe,Low Risk,0.21,0.18,0.0,0.4,2,19.54,0.22,0.2,0.01
+New Stuyahok Village,Tribe,Low Risk,0.2,0.39,0.01,0.2,1,16.74,0.33,3.17,0.16
+Ekwok ,City,Low Risk,0.2,0.17,0.0,0.2,1,15.36,0.39,0.58,0.03
+New Stuyahok ,City,Low Risk,0.2,0.25,0.01,0.2,1,16.72,0.33,3.31,0.17
+Nuiqsut ,City,Low Risk,0.2,0.1,0.0,0.2,1,15.35,0.39,0.76,0.04
+Unalakleet ,City,Low Risk,0.19,0.41,0.01,0.2,1,16.51,0.34,0.76,0.04
+Native Village of Ekwok,Tribe,Low Risk,0.19,0.62,0.01,0.2,1,15.74,0.37,0.36,0.02
+King Salmon Tribe,Tribe,Low Risk,0.18,3.01,0.06,0.2,1,17.75,0.29,0.62,0.03
+Native Village of Unalakleet,Tribe,Low Risk,0.18,0.03,0.0,0.2,1,16.27,0.35,0.35,0.02
+Shaktoolik ,City,Low Risk,0.17,56.74,1.0,0.0,0,42.52,0.0,0.01,0.0
+Native Village of Shaktoolik,Tribe,Low Risk,0.17,56.13,1.0,0.0,0,41.89,0.0,0.03,0.0
+Native Village of Nikolski,Tribe,Low Risk,0.17,0.15,0.0,0.0,0,805.76,0.0,187.26,1.0
+Native Village of Kivalina,Tribe,Low Risk,0.17,80.84,1.0,0.0,0,36.43,0.0,0.02,0.0
+Edna Bay ,City,Low Risk,0.17,1.38,0.03,0.0,0,795.56,0.0,26.33,1.0
+Port Heiden ,City,Low Risk,0.17,2.18,0.04,0.2,1,18.42,0.26,1.13,0.06
+Kivalina ,City,Low Risk,0.17,80.85,1.0,0.0,0,36.38,0.0,0.01,0.0
+Village of Ohogamiut,Tribe,Low Risk,0.16,0.1,0.0,0.4,2,23.27,0.07,0.33,0.02
+Native Village of Marshall (aka Fortuna Ledge),Tribe,Low Risk,0.16,0.05,0.0,0.4,2,23.19,0.07,0.36,0.02
+Kaltag ,City,Low Risk,0.16,0.22,0.0,0.4,2,23.24,0.07,0.08,0.0
+Native Village of Port Heiden,Tribe,Low Risk,0.16,1.11,0.02,0.2,1,20.32,0.19,3.36,0.17
+Marshall ,City,Low Risk,0.16,0.09,0.0,0.4,2,23.11,0.08,0.24,0.01
+Village of Kaltag,Tribe,Low Risk,0.16,0.1,0.0,0.4,2,23.19,0.07,0.02,0.0
+St. Michael ,City,Low Risk,0.15,10.33,0.21,0.2,1,21.85,0.13,1.28,0.06
+Native Village of Afognak,Tribe,Low Risk,0.15,0.27,0.01,0.2,1,19.04,0.24,0.12,0.01
+Sun'aq Tribe of Kodiak,Tribe,Low Risk,0.15,0.42,0.01,0.2,1,18.92,0.24,0.2,0.01
+Tangirnaq Native Village,Tribe,Low Risk,0.15,0.34,0.01,0.2,1,18.98,0.24,0.16,0.01
+Kenaitze Indian Tribe,Tribe,Low Risk,0.14,0.31,0.01,0.2,1,19.89,0.2,0.55,0.03
+Kenai ,City,Low Risk,0.14,0.75,0.02,0.2,1,19.78,0.21,0.03,0.0
+Kodiak ,City,Low Risk,0.14,0.18,0.0,0.2,1,19.17,0.23,0.01,0.0
+Native Village of Aleknagik,Tribe,Low Risk,0.12,0.22,0.0,0.2,1,21.28,0.15,0.58,0.03
+Aleknagik ,City,Low Risk,0.12,0.06,0.0,0.2,1,21.08,0.16,0.41,0.02
+Shageluk Native Village,Tribe,Low Risk,0.12,34.14,0.68,0.0,0,25.34,0.0,0.14,0.01
+Shageluk ,City,Low Risk,0.11,32.6,0.65,0.0,0,28.7,0.0,0.03,0.0
+Eklutna Native Village,Tribe,Low Risk,0.11,5.95,0.12,0.2,1,23.33,0.07,0.02,0.0
+Native Village of Tatitlek,Tribe,Low Risk,0.11,30.41,0.61,0.0,0,107.88,0.0,1.19,0.06
+Native Village of Point Hope,Tribe,Low Risk,0.1,0.39,0.01,0.2,1,23.11,0.08,1.0,0.05
+Point Hope ,City,Low Risk,0.1,0.31,0.01,0.2,1,23.01,0.08,1.1,0.06
+Teller ,City,Low Risk,0.09,0.05,0.0,0.2,1,22.93,0.08,0.08,0.0
+Native Village of Teller,Tribe,Low Risk,0.09,0.16,0.0,0.2,1,22.96,0.08,0.03,0.0
+Native Village of Mary's Igloo,Tribe,Low Risk,0.09,0.14,0.0,0.2,1,22.85,0.09,0.01,0.0
+Native Village of Napaskiak,Tribe,Low Risk,0.09,0.48,0.01,0.2,1,24.34,0.03,1.36,0.07
+Bethel ,City,Low Risk,0.09,0.71,0.01,0.2,1,23.64,0.05,0.04,0.0
+Native Village of Napaimute,Tribe,Low Risk,0.09,0.73,0.01,0.2,1,23.51,0.06,0.03,0.0
+Native Village of Belkofski,Tribe,Low Risk,0.08,2.37,0.05,0.0,0,328.67,0.0,8.51,0.43
+Native Village of Hamilton,Tribe,Low Risk,0.08,0.47,0.01,0.2,1,24.82,0.01,0.73,0.04
+Napaskiak ,City,Low Risk,0.08,0.36,0.01,0.2,1,24.47,0.02,1.23,0.06
+Oscarville Traditional Village,Tribe,Low Risk,0.08,0.07,0.0,0.2,1,24.83,0.01,0.9,0.04
+Platinum ,City,Low Risk,0.07,17.93,0.36,0.0,0,90.41,0.0,0.56,0.03
+Platinum Traditional Village,Tribe,Low Risk,0.07,18.19,0.36,0.0,0,90.34,0.0,1.3,0.06
+King Cove ,City,Low Risk,0.06,0.36,0.01,0.0,0,327.8,0.0,6.94,0.35
+Pribilof Islands Aleut Communities of St. Paul & St. George Islands (St. George Island and Saint Paul Island),Tribe,Low Risk,0.06,1.55,0.03,0.0,0,568.52,0.0,5.97,0.3
+Agdaagux Tribe of King Cove,Tribe,Low Risk,0.06,0.18,0.0,0.0,0,327.89,0.0,6.97,0.35
+Qawalangin Tribe of Unalaska,Tribe,Low Risk,0.05,2.44,0.05,0.0,0,619.87,0.0,4.91,0.25
+St. Paul ,City,Low Risk,0.05,1.44,0.03,0.0,0,568.4,0.0,5.85,0.29
+Aleut Community of St. Paul Island (See Pribilof Islands Aleut Communities of St. Paul & St. George Islands) (previously listed as Saint Paul Island (See Pribilof Islands Aleut Communities of St. Paul & St. George Islands)),Tribe,Low Risk,0.05,0.97,0.02,0.0,0,567.95,0.0,5.4,0.27
+Native Village of Tununak,Tribe,Low Risk,0.04,9.74,0.19,0.0,0,88.77,0.0,0.73,0.04
+Native Village of Unga,Tribe,Low Risk,0.04,0.41,0.01,0.0,0,219.59,0.0,4.46,0.22
+Whale Pass ,City,Low Risk,0.03,2.18,0.04,0.0,0,805.81,0.0,2.21,0.11
+Old Harbor ,City,Low Risk,0.03,1.77,0.04,0.0,0,71.53,0.0,2.76,0.14
+Qagan Tayagungin Tribe of Sand Point,Tribe,Low Risk,0.03,0.73,0.01,0.0,0,220.76,0.0,3.36,0.17
+Quinhagak ,City,Low Risk,0.03,0.37,0.01,0.0,0,85.06,0.0,2.95,0.15
+Unalaska ,City,Low Risk,0.03,0.65,0.01,0.0,0,620.16,0.0,3.03,0.15
+Sand Point ,City,Low Risk,0.03,0.71,0.01,0.0,0,220.77,0.0,3.35,0.17
+Pauloff Harbor Village,Tribe,Low Risk,0.03,0.62,0.01,0.0,0,220.84,0.0,3.26,0.16
+Native Village of Kwinhagak (aka Quinhagak),Tribe,Low Risk,0.03,0.18,0.0,0.0,0,85.5,0.0,3.47,0.17
+Egegik ,City,Low Risk,0.03,0.37,0.01,0.0,0,66.07,0.0,3.07,0.15
+Alutiiq Tribe of Old Harbor,Tribe,Low Risk,0.03,1.74,0.03,0.0,0,71.5,0.0,2.73,0.14
+Kokhanok Village,Tribe,Low Risk,0.03,0.37,0.01,0.0,0,35.62,0.0,3.14,0.16
+Umkumiut Native Village,Tribe,Low Risk,0.02,0.36,0.01,0.0,0,85.54,0.0,1.72,0.09
+Pedro Bay Village,Tribe,Low Risk,0.02,0.1,0.0,0.0,0,42.39,0.0,1.84,0.09
+Native Village of Nelson Lagoon,Tribe,Low Risk,0.02,0.33,0.01,0.0,0,205.41,0.0,2.74,0.14
+Native Village of South Naknek (previously listed as South Naknek Village),Tribe,Low Risk,0.02,1.62,0.03,0.0,0,30.63,0.0,1.33,0.07
+Arctic Village (See Native Village of Venetie Tribal Government),Tribe,Low Risk,0.02,0.17,0.0,0.0,0,47.78,0.0,2.23,0.11
+Native Village of Kwigillingok,Tribe,Low Risk,0.02,1.0,0.02,0.0,0,127.81,0.0,1.44,0.07
+Chickaloon Native Village,Tribe,Low Risk,0.02,5.64,0.11,0.0,0,36.98,0.0,0.08,0.0
+Egegik Village,Tribe,Low Risk,0.02,0.22,0.0,0.0,0,65.63,0.0,2.64,0.13
+Native Village of Barrow Inupiat Traditional Government,Tribe,Low Risk,0.02,0.83,0.02,0.0,0,187.24,0.0,1.85,0.09
+Native Village of Gakona,Tribe,Low Risk,0.02,4.01,0.08,0.0,0,32.28,0.0,0.17,0.01
+Native Village of Atka,Tribe,Low Risk,0.02,0.23,0.0,0.0,0,1145.71,0.0,2.48,0.12
+Native Village of Atqasuk,Tribe,Low Risk,0.02,0.07,0.0,0.0,0,98.35,0.0,1.74,0.09
+Inupiat Community of the Arctic Slope,Tribe,Low Risk,0.02,0.95,0.02,0.0,0,187.37,0.0,1.99,0.1
+Atka ,City,Low Risk,0.02,0.24,0.0,0.0,0,1145.7,0.0,2.51,0.13
+Alakanuk ,City,Low Risk,0.01,0.12,0.0,0.0,0,45.3,0.0,0.6,0.03
+Anaktuvuk Pass ,City,Low Risk,0.01,0.4,0.01,0.0,0,59.52,0.0,0.92,0.05
+Village of Anaktuvuk Pass,Tribe,Low Risk,0.01,0.55,0.01,0.0,0,59.52,0.0,1.07,0.05
+Atqasuk ,City,Low Risk,0.01,0.09,0.0,0.0,0,98.24,0.0,1.62,0.08
+Village of Chefornak,Tribe,Low Risk,0.01,0.03,0.0,0.0,0,102.48,0.0,0.85,0.04
+Village of Bill Moore's Slough,Tribe,Low Risk,0.01,0.22,0.0,0.0,0,25.07,0.0,0.95,0.05
+Village of Atmautluak,Tribe,Low Risk,0.01,0.03,0.0,0.0,0,40.28,0.0,1.23,0.06
+Native Village of Cantwell,Tribe,Low Risk,0.01,2.59,0.05,0.0,0,58.77,0.0,0.0,0.0
+Native Village of Akhiok,Tribe,Low Risk,0.01,0.06,0.0,0.0,0,130.87,0.0,0.95,0.05
+Klawock Cooperative Association,Tribe,Low Risk,0.01,0.25,0.0,0.0,0,853.38,0.0,0.62,0.03
+Kotlik ,City,Low Risk,0.01,0.15,0.0,0.0,0,25.43,0.0,1.29,0.06
+Kupreanof ,City,Low Risk,0.01,2.31,0.05,0.0,0,753.12,0.0,0.72,0.04
+Kotzebue ,City,Low Risk,0.01,0.46,0.01,0.0,0,65.28,0.0,0.64,0.03
+Chefornak ,City,Low Risk,0.01,0.04,0.0,0.0,0,102.45,0.0,0.87,0.04
+Mekoryuk ,City,Low Risk,0.01,4.1,0.08,0.0,0,138.34,0.0,0.12,0.01
+Hydaburg Cooperative Association,Tribe,Low Risk,0.01,0.62,0.01,0.0,0,894.46,0.0,0.67,0.03
+Chevak ,City,Low Risk,0.01,0.12,0.0,0.0,0,28.88,0.0,1.58,0.08
+Gulkana Village Council,Tribe,Low Risk,0.01,3.78,0.08,0.0,0,39.68,0.0,0.07,0.0
+Kasigluk Traditional Elders Council,Tribe,Low Risk,0.01,0.35,0.01,0.0,0,32.89,0.0,0.48,0.02
+Kaktovik Village (aka Barter Island),Tribe,Low Risk,0.01,0.18,0.0,0.0,0,196.36,0.0,1.59,0.08
+Kaguyak Village,Tribe,Low Risk,0.01,0.05,0.0,0.0,0,130.87,0.0,0.94,0.05
+Ivanof Bay Tribe,Tribe,Low Risk,0.01,1.54,0.03,0.0,0,48.31,0.0,0.06,0.0
+Igiugig Village,Tribe,Low Risk,0.01,0.27,0.01,0.0,0,29.78,0.0,0.56,0.03
+King Island Native Community,Tribe,Low Risk,0.01,1.1,0.02,0.0,0,74.13,0.0,0.27,0.01
+Knik Tribe,Tribe,Low Risk,0.01,2.63,0.05,0.0,0,30.95,0.0,0.04,0.0
+Pelican ,City,Low Risk,0.01,0.44,0.01,0.0,0,526.06,0.0,0.95,0.05
+Eek ,City,Low Risk,0.01,1.3,0.03,0.0,0,55.98,0.0,0.27,0.01
+Chuloonawick Native Village,Tribe,Low Risk,0.01,0.86,0.02,0.0,0,53.07,0.0,0.59,0.03
+Chignik Lake Village,Tribe,Low Risk,0.01,0.15,0.0,0.0,0,72.12,0.0,0.7,0.04
+Chignik Bay Tribal Council,Tribe,Low Risk,0.01,0.81,0.02,0.0,0,55.35,0.0,0.94,0.05
+Chevak Native Village,Tribe,Low Risk,0.01,0.17,0.0,0.0,0,28.78,0.0,1.48,0.07
+Native Village of False Pass,Tribe,Low Risk,0.01,0.19,0.0,0.0,0,394.76,0.0,0.8,0.04
+Mountain Village ,City,Low Risk,0.01,0.61,0.01,0.0,0,29.68,0.0,0.42,0.02
+Nunam Iqua ,City,Low Risk,0.01,0.09,0.0,0.0,0,34.5,0.0,1.35,0.07
+Nightmute ,City,Low Risk,0.01,0.19,0.0,0.0,0,85.38,0.0,1.57,0.08
+Nunapitchuk ,City,Low Risk,0.01,0.0,0.0,0.0,0,31.39,0.0,1.44,0.07
+Native Village of Eek,Tribe,Low Risk,0.01,0.05,0.0,0.0,0,54.73,0.0,0.66,0.03
+Native Village of Council,Tribe,Low Risk,0.01,0.99,0.02,0.0,0,73.99,0.0,0.38,0.02
+Native Village of Chenega,Tribe,Low Risk,0.01,2.13,0.04,0.0,0,48.86,0.0,0.04,0.0
+Shishmaref ,City,Low Risk,0.01,0.49,0.01,0.0,0,80.99,0.0,0.54,0.03
+Ugashik Village,Tribe,Low Risk,0.01,2.18,0.04,0.0,0,48.92,0.0,0.14,0.01
+Organized Village of Kake,Tribe,Low Risk,0.01,1.51,0.03,0.0,0,700.93,0.0,0.06,0.0
+Village of Alakanuk,Tribe,Low Risk,0.01,0.41,0.01,0.0,0,44.91,0.0,0.52,0.03
+Organized Village of Kasaan,Tribe,Low Risk,0.01,0.38,0.01,0.0,0,882.42,0.0,0.56,0.03
+Native Village of Tuntutuliak,Tribe,Low Risk,0.01,0.55,0.01,0.0,0,86.01,0.0,0.92,0.05
+Nunakauyarmiut Tribe,Tribe,Low Risk,0.01,0.25,0.01,0.0,0,90.65,0.0,0.76,0.04
+New Koliganek Village Council,Tribe,Low Risk,0.01,0.04,0.0,0.0,0,33.19,0.0,1.39,0.07
+Native Village of Shishmaref,Tribe,Low Risk,0.01,0.69,0.01,0.0,0,80.88,0.0,0.74,0.04
+Orutsararmiut Traditional Native Council,Tribe,Low Risk,0.01,2.15,0.04,0.0,0,26.28,0.0,0.08,0.0
+Village of Wainwright,Tribe,Low Risk,0.01,0.06,0.0,0.0,0,100.72,0.0,1.47,0.07
+Akhiok ,City,Low Risk,0.01,0.04,0.0,0.0,0,130.88,0.0,0.94,0.05
+Adak ,City,Low Risk,0.01,0.45,0.01,0.0,0,1281.0,0.0,0.68,0.03
+Village of Kotlik,Tribe,Low Risk,0.01,0.2,0.0,0.0,0,25.1,0.0,0.97,0.05
+Emmonak Village,Tribe,Low Risk,0.01,0.85,0.02,0.0,0,53.08,0.0,0.57,0.03
+Emmonak ,City,Low Risk,0.01,0.85,0.02,0.0,0,53.09,0.0,0.54,0.03
+Hydaburg ,City,Low Risk,0.01,0.4,0.01,0.0,0,894.7,0.0,0.57,0.03
+Kaktovik ,City,Low Risk,0.01,0.17,0.0,0.0,0,196.48,0.0,1.39,0.07
+Native Village of Kluti Kaah (aka Copper Center),Tribe,Low Risk,0.01,2.21,0.04,0.0,0,44.46,0.0,0.21,0.01
+Native Village of Kipnuk,Tribe,Low Risk,0.01,0.37,0.01,0.0,0,122.23,0.0,0.55,0.03
+False Pass ,City,Low Risk,0.01,0.27,0.01,0.0,0,394.66,0.0,0.93,0.05
+Native Village of Nanwalek (aka English Bay),Tribe,Low Risk,0.01,0.03,0.0,0.0,0,50.29,0.0,0.62,0.03
+Native Village of Nightmute,Tribe,Low Risk,0.01,0.26,0.01,0.0,0,85.5,0.0,1.62,0.08
+Native Village of Napakiak,Tribe,Low Risk,0.01,1.22,0.02,0.0,0,37.03,0.0,0.97,0.05
+Gambell ,City,Low Risk,0.01,0.75,0.01,0.0,0,318.57,0.0,1.28,0.06
+Toksook Bay ,City,Low Risk,0.01,0.5,0.01,0.0,0,90.87,0.0,1.0,0.05
+Wainwright ,City,Low Risk,0.01,0.25,0.0,0.0,0,100.64,0.0,1.65,0.08
+Native Village of Point Lay,Tribe,Low Risk,0.01,0.04,0.0,0.0,0,93.78,0.0,0.99,0.05
+Native Village of Perryville,Tribe,Low Risk,0.01,0.37,0.01,0.0,0,116.62,0.0,1.2,0.06
+Native Village of Paimiut,Tribe,Low Risk,0.01,1.87,0.04,0.0,0,49.13,0.0,0.07,0.0
+Native Village of Nunapitchuk,Tribe,Low Risk,0.01,0.16,0.0,0.0,0,31.46,0.0,1.33,0.07
+Native Village of Nunam Iqua,Tribe,Low Risk,0.01,0.18,0.0,0.0,0,34.45,0.0,1.18,0.06
+Native Village of Brevig Mission,Tribe,Low Risk,0.0,0.15,0.0,0.0,0,31.25,0.0,0.14,0.01
+Native Village of Ambler,Tribe,Low Risk,0.0,0.14,0.0,0.0,0,26.6,0.0,0.03,0.0
+Native Village of Akutan,Tribe,Low Risk,0.0,0.21,0.0,0.0,0,563.2,0.0,0.3,0.02
+Naknek Native Village,Tribe,Low Risk,0.0,0.18,0.0,0.0,0,29.05,0.0,0.04,0.0
+Mentasta Traditional Council,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,48.75,0.0,0.15,0.01
+Ketchikan Indian Community,Tribe,Low Risk,0.0,0.43,0.01,0.0,0,927.6,0.0,0.02,0.0
+Brevig Mission ,City,Low Risk,0.0,0.07,0.0,0.0,0,31.42,0.0,0.28,0.01
+Hoonah Indian Association,Tribe,Low Risk,0.0,0.26,0.01,0.0,0,546.58,0.0,0.08,0.0
+Koyuk ,City,Low Risk,0.0,0.3,0.01,0.0,0,28.56,0.0,0.19,0.01
+Larsen Bay ,City,Low Risk,0.0,0.05,0.0,0.0,0,96.17,0.0,0.34,0.02
+Klawock ,City,Low Risk,0.0,0.52,0.01,0.0,0,853.86,0.0,0.14,0.01
+Anchorage ,City,Low Risk,0.0,0.7,0.01,0.0,0,48.55,0.0,0.03,0.0
+Angoon ,City,Low Risk,0.0,0.12,0.0,0.0,0,630.27,0.0,0.2,0.01
+Ambler ,City,Low Risk,0.0,0.28,0.01,0.0,0,26.72,0.0,0.16,0.01
+Native Village of Deering,Tribe,Low Risk,0.0,0.12,0.0,0.0,0,27.9,0.0,0.05,0.0
+Palmer ,City,Low Risk,0.0,0.36,0.01,0.0,0,29.14,0.0,0.15,0.01
+Chinik Eskimo Community (Golovin),Tribe,Low Risk,0.0,0.31,0.01,0.0,0,40.05,0.0,0.25,0.01
+Chilkoot Indian Association (Haines),Tribe,Low Risk,0.0,0.23,0.0,0.0,0,470.43,0.0,0.15,0.01
+Chilkat Indian Village (Klukwan),Tribe,Low Risk,0.0,0.29,0.01,0.0,0,439.4,0.0,0.01,0.0
+Central Council of the Tlingit & Haida Indian Tribes,Tribe,Low Risk,0.0,0.66,0.01,0.0,0,566.97,0.0,0.1,0.01
+Native Village of Gambell,Tribe,Low Risk,0.0,0.16,0.0,0.0,0,73.41,0.0,0.04,0.0
+Native Village of Georgetown,Tribe,Low Risk,0.0,0.77,0.02,0.0,0,50.22,0.0,0.15,0.01
+Elim ,City,Low Risk,0.0,0.14,0.0,0.0,0,47.52,0.0,0.15,0.01
+Ketchikan ,City,Low Risk,0.0,0.3,0.01,0.0,0,929.98,0.0,0.13,0.01
+Ouzinkie ,City,Low Risk,0.0,0.16,0.0,0.0,0,35.03,0.0,0.4,0.02
+Nome ,City,Low Risk,0.0,0.44,0.01,0.0,0,73.85,0.0,0.01,0.0
+Native Village of Eyak (Cordova),Tribe,Low Risk,0.0,0.3,0.01,0.0,0,145.95,0.0,0.33,0.02
+Native Village of Chignik Lagoon,Tribe,Low Risk,0.0,0.34,0.01,0.0,0,58.38,0.0,0.11,0.01
+Native Village of Chitina,Tribe,Low Risk,0.0,0.11,0.0,0.0,0,31.76,0.0,0.02,0.0
+Napakiak ,City,Low Risk,0.0,0.36,0.01,0.0,0,36.3,0.0,0.43,0.02
+Native Village of Elim,Tribe,Low Risk,0.0,0.03,0.0,0.0,0,47.63,0.0,0.08,0.0
+Native Village of Diomede (aka Inalik),Tribe,Low Risk,0.0,0.03,0.0,0.0,0,154.7,0.0,0.06,0.0
+Native Village of Mekoryuk,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,134.82,0.0,0.05,0.0
+Native Village of Kotzebue,Tribe,Low Risk,0.0,0.78,0.02,0.0,0,64.94,0.0,0.07,0.0
+Native Village of Koyuk,Tribe,Low Risk,0.0,0.08,0.0,0.0,0,28.73,0.0,0.19,0.01
+Native Village of Larsen Bay,Tribe,Low Risk,0.0,0.08,0.0,0.0,0,96.2,0.0,0.37,0.02
+Native Village of Kongiganak,Tribe,Low Risk,0.0,0.16,0.0,0.0,0,110.37,0.0,0.46,0.02
+Juneau ,City,Low Risk,0.0,0.15,0.0,0.0,0,578.53,0.0,0.28,0.01
+Kake ,City,Low Risk,0.0,0.29,0.01,0.0,0,699.18,0.0,0.07,0.0
+Kasaan ,City,Low Risk,0.0,0.14,0.0,0.0,0,882.46,0.0,0.4,0.02
+Asa'carsarmiut Tribe,Tribe,Low Risk,0.0,0.31,0.01,0.0,0,29.52,0.0,0.21,0.01
+Hoonah ,City,Low Risk,0.0,0.25,0.01,0.0,0,546.55,0.0,0.11,0.01
+Hooper Bay ,City,Low Risk,0.0,0.58,0.01,0.0,0,31.11,0.0,0.24,0.01
+Native Village of Goodnews Bay,Tribe,Low Risk,0.0,0.47,0.01,0.0,0,74.04,0.0,0.22,0.01
+Native Village of Kanatak,Tribe,Low Risk,0.0,0.64,0.01,0.0,0,35.72,0.0,0.01,0.0
+Native Village of Hooper Bay,Tribe,Low Risk,0.0,0.59,0.01,0.0,0,31.13,0.0,0.28,0.01
+Native Village of Karluk,Tribe,Low Risk,0.0,0.07,0.0,0.0,0,109.17,0.0,0.14,0.01
+Angoon Community Association,Tribe,Low Risk,0.0,0.17,0.0,0.0,0,630.42,0.0,0.03,0.0
+Douglas Indian Association,Tribe,Low Risk,0.0,0.21,0.0,0.0,0,578.29,0.0,0.13,0.01
+Craig Tribal Association,Tribe,Low Risk,0.0,0.21,0.0,0.0,0,858.37,0.0,0.09,0.0
+Golovin ,City,Low Risk,0.0,0.43,0.01,0.0,0,39.93,0.0,0.01,0.0
+Goodnews Bay ,City,Low Risk,0.0,0.17,0.0,0.0,0,74.63,0.0,0.25,0.01
+Gustavus ,City,Low Risk,0.0,0.55,0.01,0.0,0,511.55,0.0,0.03,0.0
+Native Village of Tazlina,Tribe,Low Risk,0.0,0.99,0.02,0.0,0,47.27,0.0,0.07,0.0
+Wrangell ,City,Low Risk,0.0,0.34,0.01,0.0,0,806.13,0.0,0.33,0.02
+Wasilla ,City,Low Risk,0.0,0.53,0.01,0.0,0,35.88,0.0,0.06,0.0
+Wales ,City,Low Risk,0.0,0.22,0.0,0.0,0,111.67,0.0,0.22,0.01
+Valdez ,City,Low Risk,0.0,0.65,0.01,0.0,0,76.74,0.0,0.09,0.0
+Utqiagvik ,City,Low Risk,0.0,0.1,0.0,0.0,0,185.14,0.0,0.31,0.02
+Native Village of Port Lions,Tribe,Low Risk,0.0,0.51,0.01,0.0,0,41.22,0.0,0.08,0.0
+Thorne Bay ,City,Low Risk,0.0,0.32,0.01,0.0,0,864.96,0.0,0.21,0.01
+Native Village of Port Graham,Tribe,Low Risk,0.0,0.09,0.0,0.0,0,48.77,0.0,0.28,0.01
+Native Village of Ouzinkie,Tribe,Low Risk,0.0,0.0,0.0,0.0,0,35.07,0.0,0.23,0.01
+Native Village of Savoonga,Tribe,Low Risk,0.0,0.06,0.0,0.0,0,273.47,0.0,0.03,0.0
+Seward ,City,Low Risk,0.0,0.26,0.01,0.0,0,33.87,0.0,0.1,0.0
+Seldovia ,City,Low Risk,0.0,0.04,0.0,0.0,0,36.81,0.0,0.01,0.0
+Saxman ,City,Low Risk,0.0,0.06,0.0,0.0,0,934.17,0.0,0.08,0.0
+Savoonga ,City,Low Risk,0.0,0.09,0.0,0.0,0,273.37,0.0,0.06,0.0
+Nome Eskimo Community,Tribe,Low Risk,0.0,0.24,0.0,0.0,0,73.48,0.0,0.2,0.01
+Ninilchik Village,Tribe,Low Risk,0.0,0.48,0.01,0.0,0,32.12,0.0,0.05,0.0
+Native Village of Wales,Tribe,Low Risk,0.0,0.04,0.0,0.0,0,111.8,0.0,0.01,0.0
+Native Village of White Mountain,Tribe,Low Risk,0.0,0.63,0.01,0.0,0,30.24,0.0,0.03,0.0
+White Mountain ,City,Low Risk,0.0,0.35,0.01,0.0,0,30.17,0.0,0.23,0.01
+Whittier ,City,Low Risk,0.0,0.12,0.0,0.0,0,54.82,0.0,0.23,0.01
+Sitka Tribe of Alaska,Tribe,Low Risk,0.0,0.96,0.02,0.0,0,635.93,0.0,0.16,0.01
+Seldovia Village Tribe,Tribe,Low Risk,0.0,0.23,0.0,0.0,0,36.98,0.0,0.03,0.0
+Stebbins Community Association,Tribe,Low Risk,0.0,0.76,0.02,0.0,0,32.46,0.0,0.25,0.01
+Skagway Village,Tribe,Low Risk,0.0,0.49,0.01,0.0,0,462.35,0.0,0.09,0.0
+Tenakee Springs ,City,Low Risk,0.0,0.07,0.0,0.0,0,581.61,0.0,0.08,0.0
+Stebbins ,City,Low Risk,0.0,0.66,0.01,0.0,0,32.69,0.0,0.08,0.0
+Petersburg Indian Association,Tribe,Low Risk,0.0,0.17,0.0,0.0,0,755.01,0.0,0.12,0.01
+Organized Village of Saxman,Tribe,Low Risk,0.0,0.19,0.0,0.0,0,934.05,0.0,0.02,0.0
+Port Alexander ,City,Low Risk,0.0,0.11,0.0,0.0,0,733.11,0.0,0.36,0.02
+Port Lions ,City,Low Risk,0.0,0.31,0.01,0.0,0,41.23,0.0,0.01,0.0
+Cold Bay ,City,Low Risk,0.0,0.52,0.01,0.0,0,335.15,0.0,0.03,0.0
+Portage Creek Village (aka Ohgsenakale),Tribe,Low Risk,0.0,0.82,0.02,0.0,0,50.23,0.0,0.02,0.0
+Chignik ,City,Low Risk,0.0,0.17,0.0,0.0,0,55.66,0.0,0.14,0.01
+Coffman Cove ,City,Low Risk,0.0,0.22,0.0,0.0,0,824.89,0.0,0.39,0.02
+Deering ,City,Low Risk,0.0,0.18,0.0,0.0,0,27.85,0.0,0.01,0.0
+Craig ,City,Low Risk,0.0,0.11,0.0,0.0,0,858.56,0.0,0.05,0.0
+Cordova ,City,Low Risk,0.0,0.03,0.0,0.0,0,145.83,0.0,0.05,0.0
+Village of Solomon,Tribe,Low Risk,0.0,0.09,0.0,0.0,0,73.46,0.0,0.07,0.0
+Diomede ,City,Low Risk,0.0,0.05,0.0,0.0,0,154.67,0.0,0.11,0.01
+Wrangell Cooperative Association,Tribe,Low Risk,0.0,0.79,0.02,0.0,0,807.08,0.0,0.02,0.0
+Yakutat Tlingit Tribe,Tribe,Low Risk,0.0,1.01,0.02,0.0,0,258.3,0.0,0.08,0.0
+Akutan ,City,Low Risk,0.0,0.1,0.0,0.0,0,563.4,0.0,0.07,0.0
